@@ -28,4 +28,8 @@ _Some key takeaways:_
 * Pandas is a powerful tool for data manipulation and analysis. It will load, manipulate, clean, and analyze data efficiently.
 * Web Scraping can be both powerful and delicate, therefore it is a process that should be approached responsibly.
 
+***Imane Allay***
+
+We started the project by breaking it down into smaller tasks. Each task focused on getting data from different pages, arranging it, and storing it how we wanted. Along the way, we learned how to use Libraries like Beautiful Soup and Requests. We got better at making tests, changing data into CSV files, and then changing it again into Excel sheets. I'm thankful to the team for letting me become good at using Git, and I'm grateful for how well we all worked together.
+
 
