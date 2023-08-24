@@ -22,14 +22,10 @@ I had to learn how to optimize my code quickly by eliminating my while loop and 
 The Python library Beautiful Soup simplifies the process of extracting HTML from web pages. The general idea of our group project was to scrape reviews from a webpage, write that data to a CSV file, and then use pandas to read the CSV file and display the first few rows of the data frame.  Mission accomplished and made enjoyable by working with a highly capable team!
 
 _Some key takeaways:_
-> * Web scraping involves interacting with external websites, which can lead to various errors like connection issues, missing elements, etc. Implementing robust error handling to handle potential issues is paramount.
-
-> * The code assumes a specific structure of the HTML content. If the structure of the website changes, the code might break. Validation of the HTML structure is important.
-
-> * Writing unit tests using unittest is an excellent practice that helps test functions to ensure they work as expected. This helps catch issues early.
-
-> * Pandas is a powerful tool for data manipulation and analysis. It will load, manipulate, clean, and analyze data efficiently.
-
-> * Web Scraping can be both powerful and delicate, therefore it is a process that should be approached responsibly.
+* Web scraping involves interacting with external websites, which can lead to various errors like connection issues, missing elements, etc. Implementing robust error handling to handle potential issues is paramount.
+* The code assumes a specific structure of the HTML content. If the structure of the website changes, the code might break. Validation of the HTML structure is important.
+* Writing unit tests using unittest is an excellent practice that helps test functions to ensure they work as expected. This helps catch issues early.
+* Pandas is a powerful tool for data manipulation and analysis. It will load, manipulate, clean, and analyze data efficiently.
+* Web Scraping can be both powerful and delicate, therefore it is a process that should be approached responsibly.
 
 
